@@ -114,7 +114,7 @@ def main():
     src = "/input/" + names[0]
     with open(src, "rb") as fh:
         nums = list(map(int, fh.read().split()))
-    count, xs = nums[0], nums[1 : 1 + nums[0]]
+    xs = nums[1 : 1 + nums[0]]
     cache = {}
     lines = []
     for x in xs:
